@@ -41,5 +41,5 @@ cmp example.txt restored.txt && echo 'Files are identical'
 Проверяются текстовый, двоичный и пустой файлы, русский текст в UTF-8 с кириллическим именем файла и паролем, совпадение SHA-256 с `sha256sum`, восстановление содержимого через `cmp` и различие двух результатов шифрования при одном пароле.
 
 ## Debian
-
-bashnsudo
+    sudo apt install build-essential libcrypto++-dev
+    make -C hash && make -C cipher
